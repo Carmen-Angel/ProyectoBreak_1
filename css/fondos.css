@@ -1,0 +1,7 @@
+body {
+    min-height: 100vh;                          /*Asegura que el body ocupe toda la pantalla*/
+    background-color: #1a1a1a;                /* Color de respaldo si falla la imagen*/
+    background-size: cover;                     /* Cubre todo el fondo sin deformar*/
+    background-position: center;                /* Centra la imagen*/
+    background-repeat: no-repeat;               /* Evita el efecto mosaico*/
+}

@@ -19,3 +19,8 @@ HTML, CSS, JavaScript y APIs
 - enlaces.html para la lista de enlaces 
 - index.html para agrupar todos los bloques, actuando como tablero principal
 
+## Funcionalidades
+
+### Reloj
+Página con la fecha y la hora actual, según ubicación y que se actualiza cada segundo.
+Según el momento del día se muestra una serie de mensajes o recordatorios.
