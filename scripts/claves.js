@@ -17,19 +17,32 @@ const elegirCaracter = (cadena) => {
 btnGenerar.addEventListener("click", () => {
     const longitudClave = Number(longitud.value)
 
+    console.log(longitudClave)
+
     if (longitudClave < 12 || longitudClave > 50) {
         resultado.textContent = "Introduce un número entero entre 12 y 50"
+    } else if (!Number.isInteger(longitudClave)){
+        resultado.textContent = "Introduce un número entero entre 12 y 50"
     } else {
-        let contrasena = elegirCaracter(mayusculas) + elegirCaracter(minusculas) + elegirCaracter(numeros) + elegirCaracter(simbolos)
-        let caracteresRestantes = longitudClave - contrasena.length
-
+        let inicioClave = (elegirCaracter(mayusculas) + elegirCaracter(minusculas) + elegirCaracter(numeros) + elegirCaracter(simbolos)).split("")
+        
+        let caracteresRestantes = longitudClave - inicioClave.length
+       
         for (let i = 0;  i < caracteresRestantes; i++) {
-            contrasena += elegirCaracter(caracteresUnidos)
+            inicioClave.push(elegirCaracter(caracteresUnidos))
         }
 
-        resultado.textContent = contrasena
-        
-        console.log(contrasena.length)
+        const contrasena = []
+
+        while (inicioClave.length > 0) {
+            const indice = Math.floor(Math.random() * inicioClave.length)
+            const [letra] = inicioClave.splice(indice, 1)
+            contrasena.push(letra)
+        }
+
+        resultado.textContent = contrasena.join("")
     }
 })
+
+
 

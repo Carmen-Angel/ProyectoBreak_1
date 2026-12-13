@@ -24,3 +24,6 @@ HTML, CSS, JavaScript y APIs
 ### Reloj
 Página con la fecha y la hora actual, según ubicación y que se actualiza cada segundo.
 Según el momento del día se muestra una serie de mensajes o recordatorios.
+
+### 
+Página con un campo donde introducir el número de caracteres que se desea para la contraseña.
