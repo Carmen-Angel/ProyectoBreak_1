@@ -5,11 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Listado de enlaces</title>
     <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/enlaces.css">
     <link rel="stylesheet" href="./css/fondos.css">
 </head>
 <body>
-    <h1>Listado de enlaces de interes</h1>
+    <main>
+        <h1>Enlaces de interés</h1>
+        <label for="titulo">Título</label>
+        <input type="text" id="titulo" required>
+        <label for="url">URL</label>
+        <input type="url" id="url" placeholder="https://sitio.com/pagina" required>
+        <button id="btn-incluir">Añadir a la lista</button>
+        <ul id="lista"></ul>
+    </main>
+    
 
+    
+
+    <script src="./scripts/enlaces.js"></script>
     <script src="./scripts/fondos.js"></script>
 </body>
 </html>

@@ -25,5 +25,9 @@ HTML, CSS, JavaScript y APIs
 Página con la fecha y la hora actual, según ubicación y que se actualiza cada segundo.
 Según el momento del día se muestra una serie de mensajes o recordatorios.
 
-### 
+### Generador de contraseñas
 Página con un campo donde introducir el número de caracteres que se desea para la contraseña.
+
+### Listado de enlaces de interés
+Página con dos campos para la entrada de un título y un URL, un botón para añadir a la lista con su link y al pulsar te lleva a esa página.
+Cada elemento tiene un botón para eliminarlo.
