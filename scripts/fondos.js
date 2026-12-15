@@ -12,19 +12,36 @@ const fondos = [
     "./imagenes/fondo10.jpg",
 ]
 
-// función para cambiar el fondo aleatoriamente
+let ultimaFoto = ""
+
+//copia del array que iremos vaciando con .splice()
+let pendientes = fondos.slice()
+
 const cambiarFondo = () => {
-    // obtención del índice aleatorio, .length nos permite reducir o añadir elementos en el array
-    // adaptando la función automáticamente a la cantidad que contenga el array
-    const indice = Math.floor(Math.random() * fondos.length);
-    // se guarda la ruta de la imagen que toca según el índice
-    const imagen = fondos[indice]
-    // aplicación de la imagen al body, con plantillas literales
-    document.body.style.backgroundImage = `url("${imagen}")`
+    //recarga de imagenes, si ya han salido todas
+    if (pendientes.length === 0) {
+        pendientes = fondos.slice()
+    }
+
+    let indice 
+    do {
+        //elección del índice aleatorio
+        indice = Math.floor(Math.random() * pendientes.length);
+    } while (pendientes.length > 1 && pendientes[indice] === ultimaFoto)
+
+    //eliminación de elementos según su disposicón y devuelve un array con el elemento eliminado
+    const [imagenElegida] = pendientes.splice(indice, 1)
+
+
+
+    ultimaFoto = imagenElegida
+
+    //Aplicación de la imagen al fondo del body, con templeta literals
+    document.body.style.backgroundImage = `url("${imagenElegida}")`
 }
 
-// llamada para cargar la imagen
+//mostrar fondo al cargar la imagen
 cambiarFondo()
 
-// método para cambiar el fondo cada 15000 ms = 15 segundos
-setInterval(cambiarFondo, 15000)
+//cambiar el fondo cada 10000 ms (10 segundos)
+setInterval(cambiarFondo, 10000)
