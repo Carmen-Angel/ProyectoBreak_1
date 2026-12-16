@@ -1,4 +1,4 @@
-const resultado = document.getElementById("resultado")
+const comprobacion = document.getElementById("resultado")
 const localidad = document.getElementById("ciudad")
 const temperatura = document.getElementById("temperatura")
 const estado = document.getElementById("estado")
@@ -53,12 +53,12 @@ async function pedirTiempo() {
             const hora = document.createElement("p")
             hora.textContent = `${parteHora[1]} - ${dato.temp_c}ºC`
 
-            contendorHoras.append(iconoHoras, hora)
+            contenedorHoras.append(iconoHoras, hora)
             horas.append(contenedorHoras)
         });
 
     } catch (error) {
-        resultado.textContent = `Error: ${error.message}`
+        comprobacion.textContent = `Error: ${error.message}`
     } finally {
         console.log("Operación finalizada")
     }
