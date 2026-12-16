@@ -5,11 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Estación meteorológica</title>
     <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/tiempo.css">
     <link rel="stylesheet" href="./css/fondos.css">
 </head>
 <body>
-    <h1>Previsión del tiempo</h1>
+    <main>
+        <h1>Previsión del tiempo</h1>
+    <div id="resultado">
+        <p id="ciudad"></p>
+        <img id="icono" alt="">
+        <p id="temperatura"></p>
+        <p id="estado"></p>
+        <p id="lluvia"></p>
+        <p id="humedad"></p>
+        <p id="viento"></p>
+        <div id="horas"></div>
+    </div>
+    </main>
+    
 
+    <script src="./scripts/tiempo.js"></script>
     <script src="./scripts/fondos.js"></script>
 </body>
 </html>
