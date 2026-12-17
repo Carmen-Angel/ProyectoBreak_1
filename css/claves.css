@@ -1,23 +1,3 @@
-body {
-    font-size: 1.5rem;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-}
-
-main {
-    color: white;
-    background-color: rgba(0, 0, 0, 0.4);
-    padding: 40px;
-    display: flex;
-    align-items: center;
-    flex-direction: column;
-    gap: 20px;
-    border-radius: 10px;
-    max-width: 50%;
-}
-
 h1, label {
     text-align: center;
 }
