@@ -41,9 +41,9 @@ async function pedirTiempo() {
         icono.src = `https:${datos.current.condition.icon}`
         icono.alt = datos.current.condition.text
         estado.textContent = datos.current.condition.text
-        lluvia.textContent = `${datos.current.precip_mm} mm`
-        humedad.textContent = `${datos.current.humidity} %`
-        viento.textContent = `${datos.current.wind_kph} km/h`
+        lluvia.textContent = `Precipitaciones ${datos.current.precip_mm} mm`
+        humedad.textContent = `Humedad ${datos.current.humidity} %`
+        viento.textContent = `Viento ${datos.current.wind_kph} km/h`
 
         const tiempoHoras = datos.forecast.forecastday[0].hour
         

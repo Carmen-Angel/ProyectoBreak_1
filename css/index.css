@@ -1,10 +1,38 @@
 .index {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 20px;
+    gap: 40px;
 }
 
 h1 {
     justify-self: center;
     grid-column: 1 / -1;
+}
+
+.prevision {
+    display: flex;
+    overflow-x: auto;
+}
+
+@media (max-width: 700px) {
+    .index {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .reloj {
+        order: 1;
+    }
+
+    .tiempo {
+        order: 2;
+    }
+
+    .claves {
+        order: 3;
+    }
+
+    .enlaces {
+        order: 4;
+    }
 }
