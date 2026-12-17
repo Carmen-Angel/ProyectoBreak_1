@@ -1,6 +1,7 @@
 * {
     margin: 0;                                 
     padding: 0;
+    box-sizing: border-box;
 }
 
 body {
@@ -8,17 +9,36 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-direction: column;
     min-height: 100vh;
 }
 
 main {
+    flex: 1;
+    display: flex;
+    align-items: center;
     color: white;
-    background-color: rgba(0, 0, 0, 0.4);
-    padding: 40px;
+}
+
+.contenedor {
     display: flex;
     align-items: center;
     flex-direction: column;
     gap: 20px;
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 40px;
     border-radius: 10px;
-    max-width: 50%;
+}
+
+footer {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+nav {
+    display:flex;
+}
+
+nav img {
+    width: 50px;
+    height: auto;
 }

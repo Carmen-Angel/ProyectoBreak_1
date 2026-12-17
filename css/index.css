@@ -1,0 +1,10 @@
+.index {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+h1 {
+    justify-self: center;
+    grid-column: 1 / -1;
+}
