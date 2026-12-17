@@ -47,7 +47,9 @@ Muestra una previsión por horas.
 ## Instalación y uso
 
 ### Clonar el repositorio
-```git clone https://github.com/Carmen-Angel/ProyectoBreak_1.git```
+```
+git clone https://github.com/Carmen-Angel/ProyectoBreak_1.git
+```
 
 ### Uso
 En la pantalla se puede ver el reloj y el tiempo meteorológico de la ciudad de Sevilla.
