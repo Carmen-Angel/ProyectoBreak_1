@@ -34,21 +34,70 @@ main {
     display: flex;
     overflow-x: auto;
     gap: 20px;
+    max-width: 50vw;
 }
 
-.prevision p {
-    display: flex;
+.prevision div {
     text-align: center;
     font-size: 1.2rem;
     flex-shrink: 0;
 }
 
+input {
+    padding: 5px;
+    font-size: 1rem;
+}
+
+.btn-ingresar {
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: transform 200ms ease;
+}
+
+.btn-eliminar {
+    padding: 5px 10px;
+    font-size: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 200ms ease;
+}
+
+.btn-ingresar:hover, .btn-eliminar:hover {
+    transform: translateY(-4px);
+    background-color: rgb(186, 251, 251);
+}
+
+.resultado {
+    font-family: monospace;
+    overflow-wrap: anywhere;
+}
+
+li {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    list-style-type: none;
+    margin: 10px;
+    gap:40px;
+}
+
+a {
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: aliceblue;
+}
+
 footer {
     background-color: rgba(255, 255, 255, 0.5);
+    width: 100%;
 }
 
 nav {
     display:flex;
+    justify-content: center;
 }
 
 nav img {

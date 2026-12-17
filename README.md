@@ -14,7 +14,7 @@ Se incluyen vínculos para acceder a las páginas de reloj, contraseña, enlaces
 HTML, CSS, JavaScript y API de clima (WeatherAPI)
 
 ## Estructura de carpetas y archivos
-- css - contienen los archivos de reseteado de los estilos y una hoja de estilo por cada bloque
+- css - contienen un archivo general para todas las páginas, y varias hojas de estilo para los fondos, el index y el reloj
 - scripts - contienen los archivos javaScript por cada uno de los bloques y el fondo
 - imagenes - contienen 10 imágenes que se usarán como fondo en cada una de las páginas
 - reloj.html para el reloj y la fecha

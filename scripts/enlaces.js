@@ -66,6 +66,7 @@ function crearListado(titulo, url) {
 
     const btnEliminar = document.createElement("button")
     btnEliminar.textContent = "Eliminar"
+    btnEliminar.classList.add("btn-eliminar")
 
     // Al pulsar el botón se elimina los elementos de la lista, se vuelve a filtrar la lista para dejar todos menos el que coincida con ese título y se actualiza el localStorage
     btnEliminar.addEventListener("click", () => {
